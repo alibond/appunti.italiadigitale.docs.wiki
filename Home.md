@@ -24,7 +24,5 @@ Altre risorse:
   - https://github.com/italia/spid-django
   - Ambiente di test IdP: https://github.com/italia/spid-testenv2
   
-## Active Directory
-  - PyAD: https://zakird.com/pyad/index.html
-  - https://partofthething.com/thoughts/authenticating-and-populating-users-in-django-using-a-windows-active-directory-and-sasl/
+
 
