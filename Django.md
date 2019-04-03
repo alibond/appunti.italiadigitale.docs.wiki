@@ -6,4 +6,5 @@
 ## Bootstrap Templates Themes
   * https://bootswatch.com/flatly/
   * https://github.com/thomaspark/bootswatch
-
+## Crispy Forms
+* https://simpleisbetterthancomplex.com/tutorial/2018/11/28/advanced-form-rendering-with-django-crispy-forms.html
