@@ -12,3 +12,4 @@
 * https://www.techiediaries.com/python-django-ajax/
 ## Deploy on CentOS 7 with apache
 * https://devops.ionos.com/tutorials/how-to-install-django-with-apache-on-centos-7/
+* https://stackoverflow.com/questions/55485858/using-sqlite3-with-django-2-2-and-python-3-6-7-on-centos7
