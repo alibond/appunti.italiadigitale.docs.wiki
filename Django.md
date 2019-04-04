@@ -10,3 +10,5 @@
 * https://simpleisbetterthancomplex.com/tutorial/2018/11/28/advanced-form-rendering-with-django-crispy-forms.html
 ## AJAX
 * https://www.techiediaries.com/python-django-ajax/
+## Deploy on CentOS 7 with apache
+* https://devops.ionos.com/tutorials/how-to-install-django-with-apache-on-centos-7/
