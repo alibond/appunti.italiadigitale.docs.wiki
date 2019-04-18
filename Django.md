@@ -8,6 +8,7 @@
   * https://github.com/thomaspark/bootswatch
 ## Crispy Forms
 * https://simpleisbetterthancomplex.com/tutorial/2018/11/28/advanced-form-rendering-with-django-crispy-forms.html
+* https://dev.to/zxenia/django-inline-formsets-with-class-based-views-and-crispy-forms-14o6
 ## AJAX
 * https://www.techiediaries.com/python-django-ajax/
 ## Deploy on CentOS 7 with apache
