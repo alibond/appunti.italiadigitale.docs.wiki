@@ -2,6 +2,7 @@
 ## PDF Generation
  * https://codeburst.io/django-render-html-to-pdf-41a2b9c41d16
  * https://www.bedjango.com/blog/how-generate-documents-odt-secretary/
+ * http://morozov.ca/django-pdf-msword-excel-templates.html
 ## LDAP 
   * https://github.com/KENET-KE/django-ldap-user-registration
 
