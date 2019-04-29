@@ -1,4 +1,7 @@
   * https://django-project-skeleton.readthedocs.io/en/latest/index.html
+## Autocomplete
+ * https://django-autocomplete-light.readthedocs.io
+
 ## Translations
  * https://dev.to/levivm/django-app-internationalization-lj9
 
